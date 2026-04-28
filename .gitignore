@@ -1,9 +1,18 @@
-### IntelliJ IDEA ###
+############################
+# IntelliJ IDEA
+############################
+.idea/
+*.iml
 out/
-!**/src/main/**/out/
-!**/src/test/**/out/
 
-### Eclipse ###
+############################
+# Maven
+############################
+target/
+
+############################
+# Eclipse
+############################
 .apt_generated
 .classpath
 .factorypath
@@ -12,18 +21,28 @@ out/
 .springBeans
 .sts4-cache
 bin/
-!**/src/main/**/bin/
-!**/src/test/**/bin/
 
-### NetBeans ###
+############################
+# NetBeans
+############################
 /nbproject/private/
 /nbbuild/
 /dist/
 /nbdist/
 /.nb-gradle/
 
-### VS Code ###
+############################
+# VS Code
+############################
 .vscode/
 
-### Mac OS ###
+############################
+# OS Files
+############################
 .DS_Store
+Thumbs.db
+
+############################
+# Sensitive Config
+############################
+db.properties
